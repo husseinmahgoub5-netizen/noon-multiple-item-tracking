@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Noon Control - Multiple Item Tracking (Unlimited + Auto Commas)
 // @namespace    hussein.noon.tools
-// @version      3.6
+// @version      3.7
 // @description  Search, Copy and Download any number of AWBs in one go: big requests are split into batches behind the scenes (a few at a time, in parallel) and merged (JSON for the table, TSV/CSV for Copy and Download). The batch size adapts to whatever the server accepts, so 700 or 7000 AWBs both work. Keeps huge AWB lists out of the address bar so refreshing the page never fails. Also adds commas to pasted AWBs.
-// @author       husseinmahgoub5-netizen
+// @author       Hussein Mahgoub
 // @homepageURL  https://github.com/husseinmahgoub5-netizen/noon-multiple-item-tracking
 // @updateURL    https://raw.githubusercontent.com/husseinmahgoub5-netizen/noon-multiple-item-tracking/main/noon-multiple-item-tracking.user.js
 // @downloadURL  https://raw.githubusercontent.com/husseinmahgoub5-netizen/noon-multiple-item-tracking/main/noon-multiple-item-tracking.user.js
